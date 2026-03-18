@@ -320,17 +320,31 @@ h1 {
     display: inline-block;
     color: white;
 }
-
 .github-link {
-    display: inline-block;
+    display: block;
+    color: #4da6ff;
+    text-decoration: none;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+
+.github-link:hover {
+    text-decoration: underline;
+}
+
+.project_link {
+    display: block;
     color: #4da6ff;
     text-decoration: none;
     font-size: 15px;
 }
 
-.github-link:hover {
+.project_link:hover {
     text-decoration: underline;
 }
+
+
 
 /* Hover Effect */
 .project-card:hover {
